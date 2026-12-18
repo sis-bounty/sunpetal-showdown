@@ -1,12 +1,11 @@
-// A working best-game-01 entry (Node 22, standard library only): the game is this directory's
-// game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
-// modules, no library and no network request), and the program hands it in. It copies game/ and
-// screenshots/ from beside this file to /output and writes /output/dossier.json, the summary the
-// judge reads, with the vendored make.fun library. A starting point, not a winner: Block Dodger, a
-// plain 2D canvas game where a paddle dodges falling blocks and catches coins, with a title screen,
-// score, lives and levels, game over and restart, flat colours and no sound. Build your own game
-// (any genre, any library you vendor under game/, or none), put your 3 or 4 PNG or JPEG screenshots
-// in screenshots/ (the first by name is the cover) and run it.
+// Sunpetal Showdown entrypoint (Node 22, standard library only).
+// The game itself is the static site in game/: index.html plus its ES modules
+// (src/cards.js holds the 18-card pool in four suits, src/main.js the duel
+// engine, the opponent AI and the rendering), style.css for the bright garden
+// table, and no network request anywhere. This program hands that game in:
+// it copies game/ and screenshots/ (cover, title, win and loss renders) to
+// /output and writes /output/dossier.json with the vendored make.fun library,
+// which is the summary the judge reads beside the screenshots.
 //
 // Serve it locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
